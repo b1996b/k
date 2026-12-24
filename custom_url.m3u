@@ -7,6 +7,8 @@ https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3
 http://20.20.20.20:8088/201/video.m3u8
 #EXTINF:-1 , Ekattor Ayna
 https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
+#EXTINF:-1 , Somoy SCL
+http://20.20.20.20:8088/205/video.m3u8
 #EXTINF:-1 , Somoy Ayna
 https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
 #EXTINF:-1 , Somoy
