@@ -147,6 +147,8 @@ http://jiugvcta.icysmart.com/live/KS3PZD49/XQT4RR4X/33609.ts
 http://103.175.73.12:8080/live/375/375_0.m3u8
 #EXTINF:-1 , Khushboo Bangla
 http://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8
+#EXTINF:-1 , Utv
+https://stream.ottlive.co.in/ubangla/index.m3u8
 #EXTINF:-1 , Travelxp
 https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 , Animal Planet
@@ -209,7 +211,7 @@ http://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
 http://mumt05.tangotv.in/87NeALx2MUSICINDIA/index.m3u8
 #EXTINF:-1 , Music India2
 http://cdn.pishow.tv/ott/live/226/master.m3u8
-#EXTINF:-1 , ZOOM
+#EXTINF:-1 , ZOOM google
 http://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 , ZOOM2
 http://d2esfk1pb9cdob.cloudfront.net/master.m3u8
