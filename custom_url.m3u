@@ -5,18 +5,12 @@ https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 #EXTINF:-1 , Ekattor SCL
 http://20.20.20.20:8088/201/video.m3u8
-#EXTINF:-1 , Ekattor Ayna
-http://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
 #EXTINF:-1 , Somoy SCL
 http://20.20.20.20:8088/205/video.m3u8
-#EXTINF:-1 , Somoy Ayna
-http://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
 #EXTINF:-1 , Ekushey TV
 http://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 #EXTINF:-1 , Bijoy Ayna
 https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
-#EXTINF:-1 , News24 Ayna
-https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
 #EXTINF:-1 , DBC News SCL
 http://20.20.20.20:8088/204/video.m3u8
 #EXTINF:-1 , ATN News SCL
@@ -35,8 +29,6 @@ http://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 http://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 , Boishakhi
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-#EXTINF:-1 , Boishakhi Ayna
-https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
 #EXTINF:-1 , G TV jago
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 , G Tv2
@@ -57,14 +49,6 @@ http://20.20.20.20:8088/206/video.m3u8
 http://116.204.149.16/maasranga/index.m3u8
 #EXTINF:-1 , RTV
 http://116.204.149.16/rtvhd/index.m3u8
-#EXTINF:-1 , RTV Ayna
-https://tvsen5.aynaott.com/RtvHD/index.m3u8
-#EXTINF:-1 , Channel-i Ayna
-https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 , Depto TV Ayna
-https://tvsen5.aynaott.com/tK2BNdfsdfsdf/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 , Ekhon Tv Ayna
-https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8
 #EXTINF:-1 , Republic Bangla EKTV
 http://103.175.73.12:8080/live/663/663_0.m3u8
 #EXTINF:-1 , Republic Bangla
