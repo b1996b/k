@@ -234,6 +234,8 @@ http://20.20.20.20:8088/402/video.m3u8
 #EXTINF:-1 , Sony ENT SCL
 http://20.20.20.20:8088/403/video.m3u8
 #EXTINF:-1 , Sony Max
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
+#EXTINF:-1 , Sony MAX
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/151.ts
 #EXTINF:-1 , The movie Club
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
